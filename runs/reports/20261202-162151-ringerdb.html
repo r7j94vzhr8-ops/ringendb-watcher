@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ringerdb - Tabellen-Änderungen</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 32px; color: #1f2933; }
+    header { margin-bottom: 24px; }
+    a { color: #005a9c; }
+    .summary { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
+    .pill { border: 1px solid #d8dde5; border-radius: 6px; padding: 8px 10px; }
+    section { margin-top: 28px; }
+    table { border-collapse: collapse; width: 100%; font-size: 14px; }
+    th, td { border: 1px solid #d8dde5; padding: 8px 10px; vertical-align: top; text-align: left; }
+    th { background: #f4f6f8; font-weight: 700; }
+    td { overflow-wrap: anywhere; }
+    tr.added td { background: #e8f7ee; }
+    tr.changed td { background: #fff4cc; }
+    .empty { color: #697386; }
+    @media only screen and (max-width: 640px) {
+      body { margin: 12px; font-size: 16px; }
+      h1 { font-size: 22px; }
+      h2 { font-size: 19px; }
+      .summary { display: block; }
+      .pill { margin-bottom: 8px; }
+      table, tbody, tr, td { display: block; width: 100%; box-sizing: border-box; }
+      thead { display: none; }
+      table { border: 0; font-size: 15px; }
+      tr { border: 1px solid #d8dde5; border-radius: 8px; margin-bottom: 14px; overflow: hidden; }
+      td {
+        border: 0;
+        border-bottom: 1px solid #d8dde5;
+        display: grid;
+        grid-template-columns: minmax(105px, 36%) 1fr;
+        gap: 10px;
+        padding: 10px;
+      }
+      td:last-child { border-bottom: 0; }
+      td::before { content: attr(data-label); font-weight: 700; text-decoration: none; }
+      a { overflow-wrap: anywhere; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ringerdb</h1>
+    <p><a href="https://turniere.ringerdb.de/zukunft">https://turniere.ringerdb.de/zukunft</a></p>
+    <p>Geprüft am 2026-12-02 16:22:17</p>
+    <div class="summary">
+      <div class="pill">Neue Turniere: 4</div>
+      <div class="pill">Geänderte Turniere: 0</div>
+    </div>
+  </header>
+  <section>
+    <h2>Neue Turniere</h2>
+    <table><thead><tr><th>datumAb</th><th>datumBis</th><th>turnierbezeichnung</th><th>ort</th><th>ausrichtenderVerein</th><th>veranstalter</th><th>onlineMeldungAb</th><th>onlineMeldungBis</th><th>altersklassen</th><th>stilarten</th><th>anmeldelink</th></tr></thead><tbody><tr class="added"><td data-label="datumAb">03.12.2026</td><td data-label="datumBis">03.12.2026</td><td data-label="turnierbezeichnung">TaPs painit 3.12.2026</td><td data-label="ort">Tampere</td><td data-label="ausrichtenderVerein">Tampereen Painiseura</td><td data-label="veranstalter">Finnland</td><td data-label="onlineMeldungAb"></td><td data-label="onlineMeldungBis"></td><td data-label="altersklassen">PT12, PT17</td><td data-label="stilarten">Freistil</td><td data-label="anmeldelink"><a href="https://ringen.liga-db.de/de/Turniere/Detail/27065">https://ringen.liga-db.de/de/Turniere/Detail/27065</a></td></tr><tr class="added"><td data-label="datumAb">05.12.2026</td><td data-label="datumBis">05.12.2026</td><td data-label="turnierbezeichnung">64. Märjamaa kapp</td><td data-label="ort">Märjamaa</td><td data-label="ausrichtenderVerein">MK Juhan</td><td data-label="veranstalter">MK Juhan</td><td data-label="onlineMeldungAb"></td><td data-label="onlineMeldungBis"></td><td data-label="altersklassen">2013-&gt;, 2016-&gt;, Naistemaadlus, TK, Tüdrukud</td><td data-label="stilarten">Freistil, Gr.-röm.</td><td data-label="anmeldelink"><a href="https://ringen.liga-db.de/de/Turniere/Detail/27066">https://ringen.liga-db.de/de/Turniere/Detail/27066</a></td></tr><tr class="added"><td data-label="datumAb">05.12.2026</td><td data-label="datumBis">05.12.2026</td><td data-label="turnierbezeichnung"> Kinnaträffen 2026</td><td data-label="ort">Kinna</td><td data-label="ausrichtenderVerein">Kinna AK</td><td data-label="veranstalter">Västergötlands BF</td><td data-label="onlineMeldungAb"></td><td data-label="onlineMeldungBis"></td><td data-label="altersklassen">GR, GR 11, GR 13, GR 15, GR 17, GR 9, WW 11, WW 13, WW 15, WW 17, WW 9</td><td data-label="stilarten">Gr.-röm.</td><td data-label="anmeldelink"><a href="https://ringen.liga-db.de/de/Turniere/Detail/27069">https://ringen.liga-db.de/de/Turniere/Detail/27069</a></td></tr><tr class="added"><td data-label="datumAb">17.04.2027</td><td data-label="datumBis">17.04.2027</td><td data-label="turnierbezeichnung">5. Hardter Hirschpokal</td><td data-label="ort">Hardt</td><td data-label="ausrichtenderVerein">AV Germ. Hardt</td><td data-label="veranstalter">Württemberg</td><td data-label="onlineMeldungAb"></td><td data-label="onlineMeldungBis"></td><td data-label="altersklassen">U10, U13, U8</td><td data-label="stilarten">Freistil</td><td data-label="anmeldelink"><a href="https://ringen.liga-db.de/de/Turniere/Detail/27068">https://ringen.liga-db.de/de/Turniere/Detail/27068</a></td></tr></tbody></table>
+  </section>
+  <section>
+    <h2>Geänderte Turniere</h2>
+    <p class="empty">Keine Einträge.</p>
+  </section>
+</body>
+</html>
