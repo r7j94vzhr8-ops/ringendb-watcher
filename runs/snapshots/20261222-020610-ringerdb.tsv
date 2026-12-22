@@ -2,6 +2,7 @@ datumAb	datumBis	turnierbezeichnung	ort	ausrichtenderVerein	veranstalter	onlineM
 30.12.2026	30.12.2026	DB-Schulung	Wels	Oberösterreichischer Ringsportverband	Österreich			Schüler A, Schüler B, Schülerinnen A, Schülerinnen B	Freistil, Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/27046
 31.12.2026	31.12.2026	Onlinemeldung Test	Test	ASV Rübenach	ARGE Rheinlandpfalz	10.11.2026	31.12.2026	Frauen, Freundschaftskämpfe, GR-Frauen, GR-Männer, GR-U10, GR-U12, GR-U14, GR-U17, GR-U20, GR-U8, Männer, U10, U12, U14, U17, U20, U8, W-U12, W-U14, W-U17, W-U20	Freistil, Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/24786
 31.12.2026	31.12.2026	Schwäbische 2027 Beispiel	Westendorf	TSV Westendorf	Schwaben	01.10.2026	25.12.2026	Freundschaftskämpfe, U20, U8	Freistil	https://ringen.liga-db.de/de/Turniere/Detail/25877
+31.12.2026	31.12.2026	Vereinsmeisterschaft Test	Feldkirchen	TV Feldkirchen	Oberbayern			Männer, U10, U12, U8	Freistil	https://ringen.liga-db.de/de/Turniere/Detail/27102
 09.01.2027	09.01.2027	NM Senior 2027	Lambertseter	Lambertseter BK	Oslo Akershus BK			Herrer Senior, Kvinner Senior	Freistil, Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/27062
 09.01.2027	09.01.2027	Gruvcupen	Gällivare	Gällivare Sportklubb	Norrbottens Brottningsförbund			GR, GR11, GR13, GR15, GR17, GR9, WW11, WW13, WW15, WW17, WW9	Freistil, Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/27092
 16.01.2027	16.01.2027	34. Saarland Ladies Open 2027 	Heusweiler	AC Heusweiler	Saarland			U14, U17, U20F	Freistil	https://ringen.liga-db.de/de/Turniere/Detail/24840
@@ -19,22 +20,22 @@ datumAb	datumBis	turnierbezeichnung	ort	ausrichtenderVerein	veranstalter	onlineM
 30.01.2027	30.01.2027	Pfalz Meisterschaft Freistil	Thaleischweiler-Fröschen	AC Thaleischweiler	Pfalz			Freundschaftskämpfe, U-10, U-12, U-14, U-17, U-20, U-8, WU-14, WU-17	Freistil	https://ringen.liga-db.de/de/Turniere/Detail/27011
 31.01.2027	31.01.2027	Bezirksmeisterschaften Bez. 3 Jugend Greco	Bellenberg	ASV Bellenberg	Württemberg	30.11.2026	21.01.2027	U10, U12, U14, U17, U8	Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/27040
 13.02.2027	13.02.2027	Württ. Meisterschaft Männer 2027 Einladungsturnier	Korb	SC Korb	Württemberg			F, G	Freistil, Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/27079
-13.02.2027	13.02.2027	offene LM Männer, U14 Freistil	Haibach	RV Haibach	Hessen			Männer Freistil, U 14	Freistil	https://ringen.liga-db.de/de/Turniere/Detail/27095
-14.02.2027	14.02.2027	offene LM Männer, U14 gr.-röm.	Haibach	RV Haibach	Hessen			MGR, U 14	Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/27096
+13.02.2027	13.02.2027	offene LM Männer, U14 Freistil	Haibach	RV Haibach	Hessen	20.12.2026	03.02.2027	Männer Freistil, U 14	Freistil	https://ringen.liga-db.de/de/Turniere/Detail/27095
+14.02.2027	14.02.2027	offene LM Männer, U14 gr.-röm.	Haibach	RV Haibach	Hessen	20.12.2026	04.02.2027	MGR, U 14	Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/27096
 17.02.2027	17.02.2027	Schulmeisterschaften 2027	Heusweiler	AC Heusweiler	Saarland			1+2M, 1+2o, 3+4M, 3+4o	Freistil	https://ringen.liga-db.de/de/Turniere/Detail/27006
 20.02.2027	20.02.2027	Landesmeisterschaft Jugend U8, U12	Schiffweiler	ASV Hüttigweiler	Saarland	01.12.2026	16.02.2027	U12, U8	Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/25975
 20.02.2027	20.02.2027	Rheinland Pfalz Meisterschaft Freistil	Bad Kreuznach	VfL Bad Kreuznach	ARGE Rheinlandpfalz	11.11.2026	09.02.2027	Freundschaftskämpfe, U 10, U 12, U 14, U 17, U 8	Freistil	https://ringen.liga-db.de/de/Turniere/Detail/27032
 20.02.2027	20.02.2027	LM Gr.-röm.  Männer  U17  U14  U12	Ladenburg	ASV Ladenburg	Nordbaden	20.12.2026	10.02.2027	M, U12, U14, U17	Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/27081
-20.02.2027	20.02.2027	LM U17/U12 gr.-röm.	Arheilgen	SG Arheilgen	Hessen			U 12, U 17	Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/27097
+20.02.2027	20.02.2027	LM U17/U12 gr.-röm.	Arheilgen	SG Arheilgen	Hessen	20.12.2026	10.02.2027	U 12, U 17	Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/27097
 21.02.2027	21.02.2027	Landesmeisterschaft Jugend U10, U14, U17	Schiffweiler	ASV Hüttigweiler	Saarland	01.12.2026	16.02.2027	U10, U14, U17	Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/25976
-21.02.2027	21.02.2027	Offene Rheinland Pfalz Meisterschaft Weibl.	Bad Kreuznach	VfL Bad Kreuznach	ARGE Rheinlandpfalz			Freundschaftskämpfe, U 10, U 12, U 14, U 17, U23, U23 Gr.-röm.	Freistil, Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/27034
+21.02.2027	21.02.2027	Offene Rheinland Pfalz Meisterschaft Weibl.	Bad Kreuznach	VfL Bad Kreuznach	ARGE Rheinlandpfalz	21.12.2026	07.02.2027	Freundschaftskämpfe, U 10, U 12, U 14, U 17, U23, U23 Gr.-röm.	Freistil, Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/27034
 21.02.2027	21.02.2027	LM Freistil Männer  U17  U14  U12	Ladenburg	ASV Ladenburg	Nordbaden	20.12.2026	10.02.2027	M, U12, U14, U17	Freistil	https://ringen.liga-db.de/de/Turniere/Detail/27082
 21.02.2027	21.02.2027	Württembergische Meisterschaft U14/U17 Greco	Ebersbach	SV Ebersbach	Württemberg			U14, U17	Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/27094
-21.02.2027	21.02.2027	LM U17/U12 Freisil	Arheilgen	SG Arheilgen	Hessen			U 12, U 17	Freistil	https://ringen.liga-db.de/de/Turniere/Detail/27098
+21.02.2027	21.02.2027	LM U17/U12 Freisil	Arheilgen	SG Arheilgen	Hessen	21.12.2026	11.02.2027	U 12, U 17	Freistil	https://ringen.liga-db.de/de/Turniere/Detail/27098
 27.02.2027	27.02.2027	22. offene LM  Männer gr.-röm u. Freistil	Riegelsberg	KV Riegelsberg	Saarland			MF, MG	Freistil, Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/24844
 27.02.2027	27.02.2027	Baden-Württemb. Meisterschaft 2027 U20	Aalen	KSV Aalen 05 e.V.	Württemberg			F, G	Freistil, Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/27090
-27.02.2027	27.02.2027	offene LM Frauen,weibl.Jgd.u.Schülerinnen	Kleinostheim	SC Kleinostheim	Hessen			Frauen, U 12, U 14, U 17	Freistil	https://ringen.liga-db.de/de/Turniere/Detail/27099
-07.03.2027	07.03.2027	Hessenpokal U8 - U10	Krombach	KSC Krombach	Hessen			U 08, U 10	Freistil	https://ringen.liga-db.de/de/Turniere/Detail/27100
+27.02.2027	27.02.2027	offene LM Frauen,weibl.Jgd.u.Schülerinnen	Kleinostheim	SC Kleinostheim	Hessen	21.12.2026	17.02.2027	Frauen, U 12, U 14, U 17	Freistil	https://ringen.liga-db.de/de/Turniere/Detail/27099
+07.03.2027	07.03.2027	Hessenpokal U8 - U10	Krombach	KSC Krombach	Hessen	21.12.2026	25.02.2027	U 08, U 10	Freistil	https://ringen.liga-db.de/de/Turniere/Detail/27100
 13.03.2027	13.03.2027	NM Ungdom 2027	Hammerfest	Hammerfest BK	Finnmark BK			Gutter U17, Jenter U17	Freistil, Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/27063
 13.03.2027	13.03.2027	29. Maintalturnier	Donnersdorf	RSV Schonungen	Mittelfranken		09.03.2027	U10, U12, U14, U17, U20, U8	Freistil, Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/27091
 14.03.2027	14.03.2027	NM Junior 2027	Hammerffest	Hammerfest BK	Finnmark BK			GRU20, WW20F	Freistil, Gr.-röm.	https://ringen.liga-db.de/de/Turniere/Detail/27064
